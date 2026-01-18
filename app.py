@@ -4,7 +4,7 @@ Breast Cancer Prediction Web App
 Production-ready Flask application that serves a trained
 Artificial Neural Network (ANN) for breast cancer classification.
 
-Author: Noah Babadina
+Author: Adfeoye
 Model: Feed-Forward Neural Network (Keras)
 Deployment Target: Render
 """
@@ -33,7 +33,7 @@ logging.basicConfig(
 )
 logger = logging.getLogger(__name__)
 
-MODEL_PATH = "model/model_cancer_predictor.h5"
+MODEL_PATH = "model/breast_cancer_model.h5"
 THRESHOLD = 0.5
 
 # ---------------------------------------------------------
